@@ -9,6 +9,7 @@ SITES = {
     'CBSE Academic': 'https://cbseacademic.nic.in/',
     'Academic Circulars': 'https://cbseacademic.nic.in/circulars.html',
     'Examination Circulars': 'https://www.cbse.gov.in/cbsenew/examination_Circular.html',
+    'Skill Education Circulars': 'https://skilleducation.cbseit.in/#index_card',
 }
 WORDS = re.compile(r'circular|notification|notice|announcement|academic|examination|exam|curriculum|training|registration|advisory|date.?sheet|assessment|\.pdf|परिपत्र|सूचना', re.I)
 STATE = 'seen.json'
