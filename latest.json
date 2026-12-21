@@ -1,27 +1,538 @@
 {
-  "run_id": "2026-12-21T02:24:07.540478+00:00",
-  "checked_at_utc": "2026-12-21T02:24:07.540478+00:00",
+  "run_id": "2026-12-21T04:55:31.578222+00:00",
+  "checked_at_utc": "2026-12-21T04:55:31.578222+00:00",
   "baseline": false,
-  "new": [],
-  "changed": [],
-  "new_count": 0,
-  "changed_count": 0,
+  "new": [
+    {
+      "title": "RECRUITMENT",
+      "source": "CBSE Main",
+      "url": "https://www.cbse.gov.in/cbsenew/recruitment.html"
+    },
+    {
+      "title": "e-Integrity Pledge",
+      "source": "CBSE Main",
+      "url": "https://pledge.mygov.in/cvc/"
+    },
+    {
+      "title": "RAJBHASHA HINDI",
+      "source": "CBSE Main",
+      "url": "https://cbseit.in/cbse/2023/rjb_hnd/homepage.aspx"
+    },
+    {
+      "title": "POST RESULT ACTIVITIES",
+      "source": "CBSE Main",
+      "url": "https://www.cbse.gov.in/cbsenew/rchk/rchk.html"
+    },
+    {
+      "title": "Pension Window",
+      "source": "CBSE Main",
+      "url": "https://internal.cbse.gov.in/pension/login.aspx"
+    },
+    {
+      "title": "E-karmic",
+      "source": "CBSE Main",
+      "url": "http://cbseit.in/cbse/karmic/home.aspx"
+    },
+    {
+      "title": "Recruitment Rules",
+      "source": "CBSE Main",
+      "url": "https://www.cbse.gov.in/cbsenew/recruitment-rules.html"
+    },
+    {
+      "title": "School as Knowledge & Skill Hub",
+      "source": "CBSE Main",
+      "url": "https://cbseit.in/cbse/2022/Skill/Home/Home"
+    },
+    {
+      "title": "Scholarship",
+      "source": "CBSE Main",
+      "url": "https://www.cbse.gov.in/cbsenew/scholar.html"
+    },
+    {
+      "title": "Parinam Manjusha",
+      "source": "CBSE Main",
+      "url": "https://cbse.digitallocker.gov.in/"
+    },
+    {
+      "title": "Previous Years' Question Papers",
+      "source": "CBSE Main",
+      "url": "https://www.cbse.gov.in/cbsenew/question-paper.html"
+    },
+    {
+      "title": "Sample Papers",
+      "source": "CBSE Main",
+      "url": "https://www.cbse.gov.in/cbsenew/samplepaper.html"
+    },
+    {
+      "title": "Question Bank",
+      "source": "CBSE Main",
+      "url": "https://www.cbse.gov.in/cbsenew/Question_Bank.html"
+    },
+    {
+      "title": "Marking Scheme of Last Years",
+      "source": "CBSE Main",
+      "url": "https://www.cbse.gov.in/cbsenew/marking-scheme.html"
+    },
+    {
+      "title": "Sample Answer Books",
+      "source": "CBSE Main",
+      "url": "https://www.cbse.gov.in/cbsenew/model-answer.html"
+    },
+    {
+      "title": "Direct Admission - Procedure",
+      "source": "CBSE Main",
+      "url": "https://www.cbse.gov.in/cbsenew/admission.html"
+    },
+    {
+      "title": "Grading System",
+      "source": "CBSE Main",
+      "url": "https://www.cbse.gov.in/cbsenew/grading.html"
+    },
+    {
+      "title": "Moderation Policy",
+      "source": "CBSE Main",
+      "url": "https://www.cbse.gov.in/cbsenew/moderation.html"
+    },
+    {
+      "title": "E-Resources",
+      "source": "CBSE Main",
+      "url": "https://diksha.gov.in/"
+    },
+    {
+      "title": "Results",
+      "source": "CBSE Main",
+      "url": "https://results.digilocker.gov.in/"
+    },
+    {
+      "title": "Statistics",
+      "source": "CBSE Main",
+      "url": "https://www.cbse.gov.in/cbsenew/statistics.html"
+    },
+    {
+      "title": "Online Public Grievance Lodging and Monitoring System",
+      "source": "CBSE Main",
+      "url": "https://pgportal.gov.in/"
+    },
+    {
+      "title": "Ministry of Education",
+      "source": "CBSE Main",
+      "url": "https://dsel.education.gov.in/dsel"
+    },
+    {
+      "title": "National Cyber Crime Reporting Portal",
+      "source": "CBSE Main",
+      "url": "https://cybercrime.gov.in/"
+    },
+    {
+      "title": "Rajbhasha राजभाषा",
+      "source": "CBSE Academic",
+      "url": "https://rajbhasha.gov.in/"
+    },
+    {
+      "title": "National Testing Agency",
+      "source": "CBSE Main",
+      "url": "https://nta.ac.in/"
+    },
+    {
+      "title": "National Institute of Fashion Technology",
+      "source": "CBSE Main",
+      "url": "https://nift.ac.in/"
+    },
+    {
+      "title": "NSDL Database Management Limited (NDML)",
+      "source": "CBSE Main",
+      "url": "https://nad.ndml.in/"
+    },
+    {
+      "title": "Digital Locker",
+      "source": "CBSE Main",
+      "url": "https://www.digilocker.gov.in/"
+    },
+    {
+      "title": "Kendriya Vidyalaya Sangathan",
+      "source": "CBSE Main",
+      "url": "https://kvsangathan.nic.in/"
+    },
+    {
+      "title": "Navodaya Vidyalaya Samiti",
+      "source": "CBSE Main",
+      "url": "https://navodaya.gov.in/"
+    },
+    {
+      "title": "NCERT",
+      "source": "CBSE Main",
+      "url": "https://ncert.nic.in/"
+    },
+    {
+      "title": "National Institute of Open Schooling",
+      "source": "CBSE Main",
+      "url": "https://www.nios.ac.in/"
+    },
+    {
+      "title": "National Voters' Service Portal",
+      "source": "CBSE Main",
+      "url": "https://voters.eci.gov.in/"
+    },
+    {
+      "title": "FIT India",
+      "source": "CBSE Main",
+      "url": "http://fitindia.gov.in/"
+    },
+    {
+      "title": "Recruitment",
+      "source": "CBSE Main",
+      "url": "https://www.cbse.gov.in/cbsenew/recr_cir.html"
+    },
+    {
+      "title": "Personnel",
+      "source": "CBSE Main",
+      "url": "https://www.cbse.gov.in/cbsenew/personnel_cir.html"
+    },
+    {
+      "title": "Admn.II &III",
+      "source": "CBSE Main",
+      "url": "https://www.cbse.gov.in/cbsenew/adminII&III.html"
+    },
+    {
+      "title": "Legal",
+      "source": "CBSE Main",
+      "url": "https://www.cbse.gov.in/cbsenew/legal_cir.html"
+    },
+    {
+      "title": "CBSE Tenders",
+      "source": "CBSE Main",
+      "url": "https://www.cbse.gov.in/cbsenew/cbse_tender.html"
+    },
+    {
+      "title": "Types of Tender",
+      "source": "CBSE Main",
+      "url": "https://www.cbse.gov.in/cbsenew/tender.html"
+    },
+    {
+      "title": "Purchase Procedures",
+      "source": "CBSE Main",
+      "url": "https://www.cbse.gov.in/cbsenew/tender_purchase.html"
+    },
+    {
+      "title": "Judgements (Bench Mark Judgements)",
+      "source": "CBSE Main",
+      "url": "https://www.cbse.gov.in/cbsenew/judgement.html"
+    },
+    {
+      "title": "School Management",
+      "source": "CBSE Main",
+      "url": "https://www.cbse.gov.in/cbsenew/sch_mgmt.html"
+    },
+    {
+      "title": "Principal",
+      "source": "CBSE Main",
+      "url": "https://www.cbse.gov.in/cbsenew/role_principal.html"
+    },
+    {
+      "title": "Teacher",
+      "source": "CBSE Main",
+      "url": "https://www.cbse.gov.in/cbsenew/teaching_staff.html"
+    },
+    {
+      "title": "OASIS",
+      "source": "CBSE Main",
+      "url": "https://saras.cbse.gov.in/oasis"
+    },
+    {
+      "title": "Search a CBSE School",
+      "source": "CBSE Main",
+      "url": "https://saras.cbse.gov.in/SARAS/Home/Category_Wise"
+    },
+    {
+      "title": "Mandatory Directions of the Board",
+      "source": "CBSE Main",
+      "url": "https://www.cbse.gov.in/cbsenew/mandatory_directions.html"
+    },
+    {
+      "title": "Expectations from Principals",
+      "source": "CBSE Main",
+      "url": "https://www.cbse.gov.in/cbsenew/exp_principal.html"
+    },
+    {
+      "title": "Harkara",
+      "source": "CBSE Main",
+      "url": "https://parikshasangam.cbse.gov.in/ps/frmSchcomm?REF=Communication%20and%20Integrated%20Payment%20System"
+    },
+    {
+      "title": "Mandatory Directions of the Board with Regard to Teacher Qualification & Number of Teachers",
+      "source": "CBSE Main",
+      "url": "https://www.cbse.gov.in/cbsenew/teacher_qual_num.html"
+    },
+    {
+      "title": "Boards Expectations from Teachers",
+      "source": "CBSE Main",
+      "url": "https://www.cbse.gov.in/cbsenew/cbse-exp-teacher.html"
+    },
+    {
+      "title": "E-Resources",
+      "source": "CBSE Main",
+      "url": "https://www.cbse.gov.in/cbsenew/e-resources.html"
+    },
+    {
+      "title": "NCERT Textbooks NCERT Textbooks",
+      "source": "CBSE Academic",
+      "url": "https://ncert.nic.in/textbook.php"
+    },
+    {
+      "title": "TAMANNA (Try And Measure Aptitude And Natural Abilities)",
+      "source": "CBSE Main",
+      "url": "https://ncert.nic.in/tamanna/index.html"
+    },
+    {
+      "title": "Refund of Fee",
+      "source": "CBSE Main",
+      "url": "https://www.cbse.gov.in/cbsenew/refund_fee.html"
+    },
+    {
+      "title": "हिंदी",
+      "source": "CBSE Academic",
+      "url": "https://cbseacademic.nic.in/index.html?lang=hindi"
+    },
+    {
+      "title": "Home होम",
+      "source": "Academic Circulars",
+      "url": "https://cbseacademic.nic.in/index.html"
+    },
+    {
+      "title": "AI एआई",
+      "source": "CBSE Academic",
+      "url": "https://cbseacademic.nic.in/ai.html"
+    },
+    {
+      "title": "CBE Resources सीबीई संसाधन",
+      "source": "CBSE Academic",
+      "url": "https://cbseacademic.nic.in/cbe/index.html"
+    },
+    {
+      "title": "Edition Jul-Dec 25",
+      "source": "CBSE Academic",
+      "url": "https://cbseacademic.nic.in/cenbosec_JulDec25.html"
+    },
+    {
+      "title": "Edition Jan-Jun 25",
+      "source": "CBSE Academic",
+      "url": "https://cbseacademic.nic.in/cenbosec_JanJun25.html"
+    },
+    {
+      "title": "Edition Jul-Dec 24",
+      "source": "CBSE Academic",
+      "url": "https://cbseacademic.nic.in/cenbosec_JulDec24.html"
+    },
+    {
+      "title": "Edition Jan-Jun 24",
+      "source": "CBSE Academic",
+      "url": "https://cbseacademic.nic.in/cenbosec_JanJun24.html"
+    },
+    {
+      "title": "Edition Jul-Dec 23",
+      "source": "CBSE Academic",
+      "url": "https://cbseacademic.nic.in/cenbosec_JulDec23.html"
+    },
+    {
+      "title": "Edition Jan-Jun 23",
+      "source": "CBSE Academic",
+      "url": "https://cbseacademic.nic.in/cenbosec_JanJun23.html"
+    },
+    {
+      "title": "Edition Jul-Dec 22",
+      "source": "CBSE Academic",
+      "url": "https://cbseacademic.nic.in/cenbosec_JulDec22.html"
+    },
+    {
+      "title": "Launch Video",
+      "source": "CBSE Academic",
+      "url": "https://cbseacademic.nic.in/cenbosec.html"
+    },
+    {
+      "title": "CT & AI CT & AI",
+      "source": "CBSE Academic",
+      "url": "https://cbseacademic.nic.in/ct-ai.html"
+    },
+    {
+      "title": "Video",
+      "source": "CBSE Academic",
+      "url": "https://cbseacademic.nic.in/drr_video.html"
+    },
+    {
+      "title": "Flipbook",
+      "source": "CBSE Academic",
+      "url": "https://cbseacademic.nic.in/drr_flipbook.html"
+    },
+    {
+      "title": "FLN Corner एफएलएन कॉर्नर",
+      "source": "CBSE Academic",
+      "url": "https://cbseacademic.nic.in/fln/index.html"
+    },
+    {
+      "title": "Handbooks पुस्तिका",
+      "source": "CBSE Academic",
+      "url": "https://cbseacademic.nic.in/manual.html"
+    },
+    {
+      "title": "Heritage Education विरासत शिक्षा",
+      "source": "CBSE Academic",
+      "url": "https://cbseacademic.nic.in/heritage/index.html"
+    },
+    {
+      "title": "HoL अधिगम केन्द्र",
+      "source": "CBSE Academic",
+      "url": "https://cbseit.in/cbse/web/hubs"
+    },
+    {
+      "title": "HPC एचपीसी",
+      "source": "CBSE Academic",
+      "url": "https://cbseacademic.nic.in/hpc.html"
+    },
+    {
+      "title": "Life Skills जीवन कौशल",
+      "source": "CBSE Academic",
+      "url": "https://cbseacademic.nic.in/lifeskills/index.html"
+    },
+    {
+      "title": "Media Gallery मीडिया गैलरी",
+      "source": "CBSE Academic",
+      "url": "https://cbseacademic.nic.in/gallery.html"
+    },
+    {
+      "title": "E-Books and Supportive Material",
+      "source": "CBSE Academic",
+      "url": "https://cbseacademic.nic.in/publication_sqps.html"
+    },
+    {
+      "title": "CBSE Publication",
+      "source": "CBSE Academic",
+      "url": "https://cbseacademic.nic.in/cbse-publication.html"
+    },
+    {
+      "title": "Annual Report",
+      "source": "CBSE Academic",
+      "url": "https://cbseacademic.nic.in/annualreport.html"
+    },
+    {
+      "title": "Class X",
+      "source": "CBSE Academic",
+      "url": "https://cbseacademic.nic.in/qbclass10.html"
+    },
+    {
+      "title": "Class XII",
+      "source": "CBSE Academic",
+      "url": "https://cbseacademic.nic.in/qbclass12.html"
+    },
+    {
+      "title": "Additional Practice Questions",
+      "source": "CBSE Academic",
+      "url": "https://cbseacademic.nic.in/additionalPQ.html"
+    },
+    {
+      "title": "Results परिणाम",
+      "source": "CBSE Academic",
+      "url": "https://cbseacademic.nic.in/results.html"
+    },
+    {
+      "title": "SAFAL सफल",
+      "source": "CBSE Academic",
+      "url": "https://cbseacademic.nic.in/safal/index.html"
+    },
+    {
+      "title": "Class XII",
+      "source": "CBSE Academic",
+      "url": "https://cbseacademic.nic.in/SQP_CLASSXII_2026-27.html"
+    },
+    {
+      "title": "Class X",
+      "source": "CBSE Academic",
+      "url": "https://cbseacademic.nic.in/SQP_CLASSX_2026-27.html"
+    },
+    {
+      "title": "Class XII",
+      "source": "CBSE Academic",
+      "url": "https://cbseacademic.nic.in/SQP_CLASSXII_2025-26.html"
+    },
+    {
+      "title": "Class X",
+      "source": "CBSE Academic",
+      "url": "https://cbseacademic.nic.in/SQP_CLASSX_2025-26.html"
+    },
+    {
+      "title": "Class XII",
+      "source": "CBSE Academic",
+      "url": "https://cbseacademic.nic.in/SQP_CLASSXII_2024-25.html"
+    },
+    {
+      "title": "Class X",
+      "source": "CBSE Academic",
+      "url": "https://cbseacademic.nic.in/SQP_CLASSX_2024-25.html"
+    },
+    {
+      "title": "Class XII",
+      "source": "CBSE Academic",
+      "url": "https://cbseacademic.nic.in/SQP_CLASSXII_2023-24.html"
+    },
+    {
+      "title": "Class X",
+      "source": "CBSE Academic",
+      "url": "https://cbseacademic.nic.in/SQP_CLASSX_2023-24.html"
+    },
+    {
+      "title": "SQP Archive",
+      "source": "CBSE Academic",
+      "url": "https://cbseacademic.nic.in/sqp_archive.html"
+    },
+    {
+      "title": "SIC एसआईसी",
+      "source": "CBSE Academic",
+      "url": "https://sic.mic.gov.in/"
+    },
+    {
+      "title": "Skill Education कौशल शिक्षा",
+      "source": "CBSE Academic",
+      "url": "https://skilleducation.cbseit.in"
+    },
+    {
+      "title": "SQAAF एसक्यूएएएफ",
+      "source": "CBSE Academic",
+      "url": "https://cbseacadit.nic.in/sqaa"
+    },
+    {
+      "title": "Contact Us संपर्क सूत्र",
+      "source": "CBSE Academic",
+      "url": "https://cbseacademic.nic.in/contactus.html"
+    }
+  ],
+  "changed": [
+    {
+      "title": "Administration",
+      "source": "CBSE Main",
+      "url": "https://www.cbse.gov.in/cbsenew/admin.html"
+    }
+  ],
+  "new_count": 116,
+  "changed_count": 1,
   "successes": [
     {
       "source": "CBSE Main",
-      "links_found": 208
+      "links_found": 342
     },
     {
       "source": "CBSE Academic",
-      "links_found": 30
+      "links_found": 90
     },
     {
       "source": "Academic Circulars",
-      "links_found": 290
+      "links_found": 293
     },
     {
       "source": "Examination Circulars",
       "links_found": 667
+    },
+    {
+      "source": "Skill Education Circulars",
+      "links_found": 0
     }
   ],
   "failures": [],
