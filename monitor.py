@@ -41,7 +41,7 @@ def main():
                 if not href or href.startswith(('#', 'javascript:', 'mailto:', 'tel:')): continue
                 title = ' '.join(a.get_text(' ', strip=True).split())
                 context = ' '.join(a.parent.get_text(' ', strip=True).split()) if a.parent else title
-                if len(title) < 5 or not WORDS.search(title + ' ' + context[:200] + ' ' + href): continue
+                if len(title) < 5: continue
                 url = urldefrag(urljoin(response.url, href)).url
                 if urlparse(url).scheme not in ('http', 'https'): continue
                 current[url] = {'title': title[:200], 'source': source, 'url': url}
