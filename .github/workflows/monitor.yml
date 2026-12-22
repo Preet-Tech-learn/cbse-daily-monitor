@@ -1,4 +1,4 @@
-name: CBSE Monitor
+name: CBSE Monitor PDFs
 on:
   workflow_dispatch:
   schedule:
@@ -15,12 +15,12 @@ jobs:
           python-version: '3.12'
       - run: pip install -r requirements.txt
       - run: python monitor.py
-      - name: Publish public results
+      - name: Commit results and downloaded PDFs
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add seen.json latest.json
+          git add seen_pdfs.json latest.json circular_pdfs/
           if ! git diff --cached --quiet; then
-            git commit -m 'Update CBSE results'
+            git commit -m 'Record new CBSE circular PDFs'
             git push
           fi
