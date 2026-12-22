@@ -1,7 +1,7 @@
 {
-  "run_id": "2026-12-22T02:16:22.326237+00:00",
-  "checked_at_utc": "2026-12-22T02:16:22.326237+00:00",
-  "baseline": false,
+  "run_id": "2026-12-22T04:24:23.774096+00:00",
+  "checked_at_utc": "2026-12-22T04:24:23.774096+00:00",
+  "baseline": true,
   "new": [],
   "changed": [],
   "new_count": 0,
@@ -9,25 +9,22 @@
   "successes": [
     {
       "source": "CBSE Main",
-      "links_found": 208
+      "pdf_links": 120
     },
     {
       "source": "CBSE Academic",
-      "links_found": 30
+      "pdf_links": 15
     },
     {
       "source": "Academic Circulars",
-      "links_found": 290
+      "pdf_links": 284
     },
     {
       "source": "Examination Circulars",
-      "links_found": 667
-    },
-    {
-      "source": "Skill Education Circulars",
-      "links_found": 0
+      "pdf_links": 673
     }
   ],
   "failures": [],
-  "note": "Best-effort link detection only. Verify original CBSE notices; blocked pages are reported as failures."
+  "downloaded_count": 0,
+  "note": "New means newly detected PDF URL since last successful run, not proven publication within 24 hours. First run records a baseline. PDFs may be inaccessible."
 }
