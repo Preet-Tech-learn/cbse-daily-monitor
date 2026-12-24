@@ -1,12 +1,21 @@
 {
-  "run_id": "2026-12-23T02:16:14.620370+00:00",
-  "checked_at_utc": "2026-12-23T02:16:14.620370+00:00",
+  "run_id": "2026-12-24T02:17:52.002052+00:00",
+  "checked_at_utc": "2026-12-24T02:17:52.002052+00:00",
   "baseline": false,
-  "new": [],
-  "new_count": 0,
+  "new": [
+    {
+      "title": "Celebration of Veer Baal Diwas on 26th December, 2026 – reg.",
+      "url": "https://cbseacademic.nic.in/web_material/Circulars/2026/87_Circular_2026.pdf",
+      "source": "CBSE Academic",
+      "via": "https://cbseacademic.nic.in/index.html",
+      "pdf_size_bytes": 1394128,
+      "download_url": "circular_pdfs/dbe3419c60e11dd1f0.pdf"
+    }
+  ],
+  "new_count": 1,
   "changed": [],
   "changed_count": 0,
-  "downloaded_count": 0,
+  "downloaded_count": 1,
   "followed_pages": [
     {
       "title": "POST RESULT ACTIVITIES",
@@ -87,15 +96,15 @@
   "successes": [
     {
       "source": "CBSE Main",
-      "pdf_links": 103
+      "pdf_links": 45
     },
     {
       "source": "CBSE Academic",
-      "pdf_links": 15
+      "pdf_links": 16
     },
     {
       "source": "Academic Circulars",
-      "pdf_links": 279
+      "pdf_links": 280
     },
     {
       "source": "Examination Circulars",
