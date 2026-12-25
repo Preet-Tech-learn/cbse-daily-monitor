@@ -1,21 +1,28 @@
 {
-  "run_id": "2026-12-24T02:17:52.002052+00:00",
-  "checked_at_utc": "2026-12-24T02:17:52.002052+00:00",
+  "run_id": "2026-12-25T02:18:13.655206+00:00",
+  "checked_at_utc": "2026-12-25T02:18:13.655206+00:00",
   "baseline": false,
   "new": [
     {
-      "title": "Celebration of Veer Baal Diwas on 26th December, 2026 – reg.",
-      "url": "https://cbseacademic.nic.in/web_material/Circulars/2026/87_Circular_2026.pdf",
+      "title": "ENGLISH",
+      "url": "https://www.cbse.gov.in/cbsenew/documents/Notification_Class_IX_XI_Registration_26_24122026.pdf",
+      "source": "Examination Circulars",
+      "pdf_size_bytes": 2387447,
+      "download_url": "circular_pdfs/bfecfff9702d07fe48.pdf"
+    },
+    {
+      "title": "Submission of details of Art-Integrated Project at KALASETU Portal – reg.",
+      "url": "https://cbseacademic.nic.in/web_material/Circulars/2026/88_Circular_2026.pdf",
       "source": "CBSE Academic",
       "via": "https://cbseacademic.nic.in/index.html",
-      "pdf_size_bytes": 1394128,
-      "download_url": "circular_pdfs/dbe3419c60e11dd1f0.pdf"
+      "pdf_size_bytes": 753554,
+      "download_url": "circular_pdfs/ad8529d6dc3b5fc76b.pdf"
     }
   ],
-  "new_count": 1,
+  "new_count": 2,
   "changed": [],
   "changed_count": 0,
-  "downloaded_count": 1,
+  "downloaded_count": 2,
   "followed_pages": [
     {
       "title": "POST RESULT ACTIVITIES",
@@ -96,19 +103,19 @@
   "successes": [
     {
       "source": "CBSE Main",
-      "pdf_links": 45
+      "pdf_links": 46
     },
     {
       "source": "CBSE Academic",
-      "pdf_links": 16
+      "pdf_links": 17
     },
     {
       "source": "Academic Circulars",
-      "pdf_links": 280
+      "pdf_links": 281
     },
     {
       "source": "Examination Circulars",
-      "pdf_links": 671
+      "pdf_links": 672
     },
     {
       "source": "CBSE Recruitment",
