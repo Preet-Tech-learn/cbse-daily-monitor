@@ -1,28 +1,12 @@
 {
-  "run_id": "2026-12-25T02:18:13.655206+00:00",
-  "checked_at_utc": "2026-12-25T02:18:13.655206+00:00",
+  "run_id": "2026-12-26T02:11:38.933932+00:00",
+  "checked_at_utc": "2026-12-26T02:11:38.933932+00:00",
   "baseline": false,
-  "new": [
-    {
-      "title": "ENGLISH",
-      "url": "https://www.cbse.gov.in/cbsenew/documents/Notification_Class_IX_XI_Registration_26_24122026.pdf",
-      "source": "Examination Circulars",
-      "pdf_size_bytes": 2387447,
-      "download_url": "circular_pdfs/bfecfff9702d07fe48.pdf"
-    },
-    {
-      "title": "Submission of details of Art-Integrated Project at KALASETU Portal – reg.",
-      "url": "https://cbseacademic.nic.in/web_material/Circulars/2026/88_Circular_2026.pdf",
-      "source": "CBSE Academic",
-      "via": "https://cbseacademic.nic.in/index.html",
-      "pdf_size_bytes": 753554,
-      "download_url": "circular_pdfs/ad8529d6dc3b5fc76b.pdf"
-    }
-  ],
-  "new_count": 2,
+  "new": [],
+  "new_count": 0,
   "changed": [],
   "changed_count": 0,
-  "downloaded_count": 2,
+  "downloaded_count": 0,
   "followed_pages": [
     {
       "title": "POST RESULT ACTIVITIES",
