@@ -1,12 +1,21 @@
 {
-  "run_id": "2026-12-28T02:19:26.429621+00:00",
-  "checked_at_utc": "2026-12-28T02:19:26.429621+00:00",
+  "run_id": "2026-12-29T03:11:42.654448+00:00",
+  "checked_at_utc": "2026-12-29T03:11:42.654448+00:00",
   "baseline": false,
-  "new": [],
-  "new_count": 0,
+  "new": [
+    {
+      "title": "कलासेतु पोर्टल पर कला-एकीकृत परियोजना के विवरण को प्रस्तुत करने के संबंध में",
+      "url": "https://cbseacademic.nic.in/web_material/Circulars/2026/88_Circular_2026_hi.pdf",
+      "source": "CBSE Academic",
+      "via": "https://cbseacademic.nic.in/index.html",
+      "pdf_size_bytes": 951952,
+      "download_url": "circular_pdfs/4398d2e88430d80666.pdf"
+    }
+  ],
+  "new_count": 1,
   "changed": [],
   "changed_count": 0,
-  "downloaded_count": 0,
+  "downloaded_count": 1,
   "followed_pages": [
     {
       "title": "POST RESULT ACTIVITIES",
@@ -91,11 +100,11 @@
     },
     {
       "source": "CBSE Academic",
-      "pdf_links": 17
+      "pdf_links": 18
     },
     {
       "source": "Academic Circulars",
-      "pdf_links": 281
+      "pdf_links": 282
     },
     {
       "source": "Examination Circulars",
@@ -103,7 +112,7 @@
     },
     {
       "source": "CBSE Recruitment",
-      "pdf_links": 158
+      "pdf_links": 156
     }
   ],
   "failures": [
