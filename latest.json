@@ -1,12 +1,29 @@
 {
-  "run_id": "2026-12-30T02:16:13.829169+00:00",
-  "checked_at_utc": "2026-12-30T02:16:13.829169+00:00",
+  "run_id": "2026-12-31T02:16:33.676843+00:00",
+  "checked_at_utc": "2026-12-31T02:16:33.676843+00:00",
   "baseline": false,
-  "new": [],
-  "new_count": 0,
+  "new": [
+    {
+      "title": "National Level Painting and Slogan Writing Competition in Schools to commemorate World Wetland Day, 2027 - reg.",
+      "url": "https://cbseacademic.nic.in/web_material/Circulars/2026/90_Circular_2026.pdf",
+      "source": "CBSE Academic",
+      "via": "https://cbseacademic.nic.in/index.html",
+      "pdf_size_bytes": 1547530,
+      "download_url": "circular_pdfs/9130c7ab0452f762a9.pdf"
+    },
+    {
+      "title": "Pariksha Pe Charcha (PPC) 2027 – reg.",
+      "url": "https://cbseacademic.nic.in/web_material/Circulars/2026/89_Circular_2026.pdf",
+      "source": "CBSE Academic",
+      "via": "https://cbseacademic.nic.in/index.html",
+      "pdf_size_bytes": 1864748,
+      "download_url": "circular_pdfs/89c1e26b386a9ac6da.pdf"
+    }
+  ],
+  "new_count": 2,
   "changed": [],
   "changed_count": 0,
-  "downloaded_count": 0,
+  "downloaded_count": 2,
   "followed_pages": [
     {
       "title": "POST RESULT ACTIVITIES",
@@ -91,11 +108,11 @@
     },
     {
       "source": "CBSE Academic",
-      "pdf_links": 18
+      "pdf_links": 17
     },
     {
       "source": "Academic Circulars",
-      "pdf_links": 282
+      "pdf_links": 284
     },
     {
       "source": "Examination Circulars",
@@ -103,7 +120,7 @@
     },
     {
       "source": "CBSE Recruitment",
-      "pdf_links": 156
+      "pdf_links": 158
     }
   ],
   "failures": [
