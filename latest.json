@@ -1,171 +1,12 @@
 {
-  "run_id": "2027-01-01T02:22:17.254596+00:00",
-  "checked_at_utc": "2027-01-01T02:22:17.254596+00:00",
+  "run_id": "2027-01-02T02:11:23.434286+00:00",
+  "checked_at_utc": "2027-01-02T02:11:23.434286+00:00",
   "baseline": false,
-  "new": [
-    {
-      "title": "Press Release: CBSE Successfully Conducts the 22nd Edition of the Central Teacher Eligibility Test (CTET) (544 KB)",
-      "url": "https://www.cbse.gov.in/cbsenew/documents/Press_Release_CTET_22_13122026.pdf",
-      "source": "CBSE Main",
-      "pdf_size_bytes": 557505,
-      "download_url": "circular_pdfs/828a15d7c0ca281428.pdf"
-    },
-    {
-      "title": "Display of NCB Awareness Poster 'Nasha Mukt Vidyalaya - Our School is a DrugFree Campus' in CBSE Affiliated Schools (476 KB)",
-      "url": "https://www.cbse.gov.in/cbsenew/documents/Circular_01122026.pdf",
-      "source": "CBSE Main",
-      "pdf_size_bytes": 488084,
-      "download_url": "circular_pdfs/fcb7e1a5e4a02004c6.pdf"
-    },
-    {
-      "title": "विश्व आर्द्रभूमि दिवस, 2027 के उपलक्ष्य में विद्यालयों में राष्ट्रीय स्तर की चित्रकला एवं नारा लेखन प्रतियोगिता आयोजित करने के संबंध में",
-      "url": "https://cbseacademic.nic.in/web_material/Circulars/2026/90_Circular_2026_hi.pdf",
-      "source": "CBSE Academic",
-      "via": "https://cbseacademic.nic.in/index.html",
-      "pdf_size_bytes": 2973922,
-      "download_url": "circular_pdfs/ef264297cb48322c14.pdf"
-    },
-    {
-      "title": "Class XI (Academic Session 2018-19) Computer Science (New Syllabus)",
-      "url": "https://cbseacademic.nic.in/web_material/faq/2018/FAQ-11CS.pdf",
-      "source": "CBSE Academic",
-      "via": "https://cbseacademic.nic.in/FAQ.html",
-      "pdf_size_bytes": 107849,
-      "download_url": "circular_pdfs/2a308322fc9753b027.pdf"
-    },
-    {
-      "title": "Class XI (Academic Session 2018-19) Informatics Practices (New Syllabus)",
-      "url": "https://cbseacademic.nic.in/web_material/faq/2018/FAQ-11IP.pdf",
-      "source": "CBSE Academic",
-      "via": "https://cbseacademic.nic.in/FAQ.html",
-      "pdf_size_bytes": 87921,
-      "download_url": "circular_pdfs/96b27278b3dd76c32c.pdf"
-    },
-    {
-      "title": "Handbook",
-      "url": "https://cbseacademic.nic.in/web_material/Curriculum25/publication/secondary/417_AI_Handbook_Class9.pdf",
-      "source": "CBSE Academic",
-      "via": "https://cbseacademic.nic.in/ai.html",
-      "pdf_size_bytes": 9939636,
-      "download_url": "circular_pdfs/2b39fca4b4add6e482.pdf"
-    },
-    {
-      "title": "Integration Manual",
-      "url": "https://cbseacademic.nic.in/web_material/Curriculum20/AI_Integration_Manual.pdf",
-      "source": "CBSE Academic",
-      "via": "https://cbseacademic.nic.in/ai.html",
-      "pdf_size_bytes": 2769603,
-      "download_url": "circular_pdfs/05e4e7bd1e37171614.pdf"
-    },
-    {
-      "title": "Introduction",
-      "url": "https://cbseacademic.nic.in/web_material/Curriculum20/AI_Integration_Manual_Introduction.pdf",
-      "source": "CBSE Academic",
-      "via": "https://cbseacademic.nic.in/ai.html",
-      "pdf_size_bytes": 1435280,
-      "download_url": "circular_pdfs/88b3bbdd8a47335d4b.pdf"
-    },
-    {
-      "title": "Hindi",
-      "url": "https://cbseacademic.nic.in/web_material/Curriculum20/AI_Integration_Manual_Hindi.pdf",
-      "source": "CBSE Academic",
-      "via": "https://cbseacademic.nic.in/ai.html",
-      "pdf_size_bytes": 3713094,
-      "download_url": "circular_pdfs/28f5855914a8ec5839.pdf"
-    },
-    {
-      "title": "English",
-      "url": "https://cbseacademic.nic.in/web_material/Curriculum20/AI_Integration_Manual_English.pdf",
-      "source": "CBSE Academic",
-      "via": "https://cbseacademic.nic.in/ai.html",
-      "pdf_size_bytes": 2604567,
-      "download_url": "circular_pdfs/8f61154d293197bc54.pdf"
-    },
-    {
-      "title": "Mathematics",
-      "url": "https://cbseacademic.nic.in/web_material/Curriculum20/AI_Integration_Manual_Maths.pdf",
-      "source": "CBSE Academic",
-      "via": "https://cbseacademic.nic.in/ai.html",
-      "pdf_size_bytes": 2890699,
-      "download_url": "circular_pdfs/ed9e7c7ebb775f9eaa.pdf"
-    },
-    {
-      "title": "Science",
-      "url": "https://cbseacademic.nic.in/web_material/Curriculum20/AI_Integration_Manual_Science.pdf",
-      "source": "CBSE Academic",
-      "via": "https://cbseacademic.nic.in/ai.html",
-      "pdf_size_bytes": 3205553,
-      "download_url": "circular_pdfs/f74e022792c642a5bc.pdf"
-    },
-    {
-      "title": "Social Science",
-      "url": "https://cbseacademic.nic.in/web_material/Curriculum20/AI_Integration_Manual_SocialScience.pdf",
-      "source": "CBSE Academic",
-      "via": "https://cbseacademic.nic.in/ai.html",
-      "pdf_size_bytes": 2425346,
-      "download_url": "circular_pdfs/c392d49ba5821ea861.pdf"
-    },
-    {
-      "title": "AIoT Integration Manual",
-      "url": "https://cbseacademic.nic.in/web_material/Curriculum23/AIoT_Integration_Manual.pdf",
-      "source": "CBSE Academic",
-      "via": "https://cbseacademic.nic.in/ai.html",
-      "pdf_size_bytes": 6999875,
-      "download_url": "circular_pdfs/cc24e1139e7176628b.pdf"
-    },
-    {
-      "title": "Class IX",
-      "url": "https://cbseacademic.nic.in/web_material/Curriculum25/sec/417-AI-IX.pdf",
-      "source": "CBSE Academic",
-      "via": "https://cbseacademic.nic.in/ai.html",
-      "pdf_size_bytes": 471080,
-      "download_url": "circular_pdfs/843e54ab0f3b5fce4b.pdf"
-    },
-    {
-      "title": "Class X",
-      "url": "https://cbseacademic.nic.in/web_material/Curriculum25/sec/417-AI-X.pdf",
-      "source": "CBSE Academic",
-      "via": "https://cbseacademic.nic.in/ai.html",
-      "pdf_size_bytes": 365106,
-      "download_url": "circular_pdfs/3e90f0729507e13917.pdf"
-    },
-    {
-      "title": "Class XI",
-      "url": "https://cbseacademic.nic.in/web_material/Curriculum25/SrSec/843-AI-XI.pdf",
-      "source": "CBSE Academic",
-      "via": "https://cbseacademic.nic.in/ai.html",
-      "pdf_size_bytes": 417670,
-      "download_url": "circular_pdfs/ce90336a821d1c4878.pdf"
-    },
-    {
-      "title": "Class XII",
-      "url": "https://cbseacademic.nic.in/web_material/Curriculum25/SrSec/843-AI-XII.pdf",
-      "source": "CBSE Academic",
-      "via": "https://cbseacademic.nic.in/ai.html",
-      "pdf_size_bytes": 357444,
-      "download_url": "circular_pdfs/ee0b8416550edf4c70.pdf"
-    },
-    {
-      "title": "AI Projects",
-      "url": "https://cbseacademic.nic.in/web_material/Curriculum20/AI_Project_Showcase.pdf",
-      "source": "CBSE Academic",
-      "via": "https://cbseacademic.nic.in/ai.html",
-      "pdf_size_bytes": 1178802,
-      "download_url": "circular_pdfs/42c618dcbc8e0d1b3b.pdf"
-    },
-    {
-      "title": "417-FAQ.pdf",
-      "url": "https://cbseacademic.nic.in/web_material/Curriculum20/Class_IX/417-FAQ.pdf",
-      "source": "CBSE Academic",
-      "via": "https://cbseacademic.nic.in/ai.html",
-      "pdf_size_bytes": 918165,
-      "download_url": "circular_pdfs/c1a2558546774d80a1.pdf"
-    }
-  ],
-  "new_count": 20,
+  "new": [],
+  "new_count": 0,
   "changed": [],
   "changed_count": 0,
-  "downloaded_count": 20,
+  "downloaded_count": 0,
   "followed_pages": [
     {
       "title": "POST RESULT ACTIVITIES",
@@ -262,7 +103,7 @@
     },
     {
       "source": "CBSE Recruitment",
-      "pdf_links": 156
+      "pdf_links": 158
     }
   ],
   "failures": [
